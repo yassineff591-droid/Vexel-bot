@@ -1,0 +1,12 @@
+{
+  "name": "vexel-bot",
+  "version": "1.0.0",
+  "description": "Discord economy and moderation bot",
+  "main": "vexel.js",
+  "scripts": {
+    "start": "node vexel.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
